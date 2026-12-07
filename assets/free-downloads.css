@@ -1,0 +1,13 @@
+/* FREE-DOWNLOADS form styling: clear and theme-independent */
+.ostertag-freemail-downloads-box{max-width:560px;padding:1.6rem;border:2px solid #c8d6e2;border-radius:12px;background:#f7fbff;box-shadow:0 4px 16px rgba(20,50,80,.08);margin:1.25rem 0;color:#243447}
+.ostertag-freemail-downloads-box .ostertag-freemail-downloads-title{margin:0 0 1.25rem;font-size:1.35rem;line-height:1.35;color:#17324d}
+.ostertag-freemail-downloads-form{display:grid;gap:.7rem}
+.ostertag-freemail-downloads-form label{font-weight:700;color:#243447}
+.ostertag-freemail-downloads-form input[type=email]{width:100%;box-sizing:border-box;padding:.85rem;border:1px solid #9aaebe;border-radius:5px;background:#fff;color:#17212b;font-size:1rem}
+.ostertag-freemail-downloads-form input[type=email]:focus{outline:2px solid #009fe3;outline-offset:2px;border-color:#009fe3}
+.ostertag-freemail-downloads-form button{justify-self:start;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:.8rem 1.25rem;border:0;border-radius:5px;background:#008fce;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+.ostertag-freemail-downloads-form button:hover,.ostertag-freemail-downloads-form button:focus{background:#006fa5;color:#fff}
+.ostertag-freemail-downloads-privacy{font-size:.9rem;color:#536575;margin:.2rem 0 0}
+.ostertag-freemail-downloads-notice{max-width:560px;padding:1rem 1.25rem;border-radius:8px;margin:1rem 0;font-weight:600}
+.ostertag-freemail-downloads-success{background:#e8f7ed;border:1px solid #75c58e;color:#176534}
+.ostertag-freemail-downloads-error{background:#fff0f0;border:1px solid #d88;color:#8b2020}
